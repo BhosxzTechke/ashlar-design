@@ -1,0 +1,11 @@
+# The skill itself has no build output. These keep test runs out of the repo
+# if you try the scripts inside this folder.
+node_modules/
+preview/
+copy/
+_research/
+_shots/
+elementor/
+*.log
+.DS_Store
+Thumbs.db
