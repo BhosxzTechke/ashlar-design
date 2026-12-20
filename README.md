@@ -1,4 +1,4 @@
-# 🧱 Ashlar: interview-first website design skill for Claude
+# Ashlar: interview-first website design skill for Claude
 
 **Premium, non-template website previews, built the way a real designer works: ask first, measure the references, then build and check.**
 
@@ -8,27 +8,27 @@ It has two modes:
 
 | Mode | Use it when | What you get |
 |---|---|---|
-| 🎨 **Design mode** | You need a new homepage or landing page, design options to show a client, or a redesign that "looks too generic" | A piece-by-piece preview (hero, header, footer, section order, then the full page) |
-| 🧬 **Clone mode** | You need an existing live page copied exactly (spacing, hover, motion, images) | Elementor JSON (Pro or Free) or plain HTML/CSS/JS that matches the live site |
+| **Design mode** | You need a new homepage or landing page, design options to show a client, or a redesign that "looks too generic" | A piece-by-piece preview (hero, header, footer, section order, then the full page) |
+| **Clone mode** | You need an existing live page copied exactly (spacing, hover, motion, images) | Elementor JSON (Pro or Free) or plain HTML/CSS/JS that matches the live site |
 
 ---
 
-## ✨ What makes it different
+## What makes it different
 
 | | |
 |---|---|
-| 🗣️ **Interview first** | It asks before it builds: new design or clone, brand material, inspiration, main action, pages, copy, photos, animation level, build target. It never assumes facts about your client. |
-| 📏 **Measures references** | When you pick a reference site, it measures it (type sizes, colours, borders, shadows, masks, fades) with a headless browser and writes a teardown. It copies the *craft*, never the logo, name or wording. |
-| 🚫 **Anti-template** | Every client must differ from the last ones in at least four "levers" (hero type, section order, heading style, lists, background rhythm, motion, skeleton, reference-derived devices). A per-client `patterns-used.md` log keeps learned tricks from turning into a new template. |
-| ✍️ **Honest copy** | Client-only facts (reviews, prices, licence numbers, stats) are never invented. They become `[PLACEHOLDER]` or clearly marked `SAMPLE` content. SEO, GEO and AEO rules are built in. |
-| 🖼️ **No AI images** | It never generates, edits, crops or upscales website images. Without photos it draws the visuals as product UI and CSS. |
-| 🧩 **Piece by piece** | 3 options for the hero, then 3 headers, 3 footers, 3 section orders. You pick each one. The full page comes last. |
-| ✅ **Checks like a reviewer** | Screenshots at 1440, 1024, 768, 390 and 360, horizontal-overflow check, every animated block checked, copy audit. It tells you what it did *not* check. |
-| ♿ **Calm motion** | You choose Quiet, Balanced, High or Mixed. Every animation turns off under `prefers-reduced-motion`. |
+| **Interview first** | It asks before it builds: new design or clone, brand material, inspiration, main action, pages, copy, photos, animation level, build target. It never assumes facts about your client. |
+| **Measures references** | When you pick a reference site, it measures it (type sizes, colours, borders, shadows, masks, fades) with a headless browser and writes a teardown. It copies the *craft*, never the logo, name or wording. |
+| **Anti-template** | Every client must differ from the last ones in at least four "levers" (hero type, section order, heading style, lists, background rhythm, motion, skeleton, reference-derived devices). A per-client `patterns-used.md` log keeps learned tricks from turning into a new template. |
+| **Honest copy** | Client-only facts (reviews, prices, licence numbers, stats) are never invented. They become `[PLACEHOLDER]` or clearly marked `SAMPLE` content. SEO, GEO and AEO rules are built in. |
+| **No AI images** | It never generates, edits, crops or upscales website images. Without photos it draws the visuals as product UI and CSS. |
+| **Piece by piece** | 3 options for the hero, then 3 headers, 3 footers, 3 section orders. You pick each one. The full page comes last. |
+| **Checks like a reviewer** | Screenshots at 1440, 1024, 768, 390 and 360, horizontal-overflow check, every animated block checked, copy audit. It tells you what it did *not* check. |
+| **Calm motion** | You choose Quiet, Balanced, High or Mixed. Every animation turns off under `prefers-reduced-motion`. |
 
 ---
 
-## 🛠️ Install
+## Install
 
 ### What you need
 - **Claude Code** (CLI, desktop app or IDE extension). The skill also loads in other Claude apps that support custom skills, but the screenshot and measuring scripts need a computer with Node and a browser.
@@ -69,7 +69,7 @@ What skills do you have?
 
 ---
 
-## 🚀 How to use it
+## How to use it
 
 Say what you need in plain words. For example:
 
@@ -96,7 +96,7 @@ Claude will ask its questions first. Open questions (name, what they sell) are p
 
 ---
 
-## 🧭 The flow
+## The flow
 
 ```mermaid
 flowchart TD
@@ -119,7 +119,7 @@ It stops and waits for you twice: after the direction plan and after the copy fi
 
 ---
 
-## 📂 Project folders
+## Project folders
 
 The skill keeps every client in the same layout, so many clients can live in one project. Create them with:
 
@@ -140,7 +140,7 @@ elementor/_shared/lib.mjs           Elementor helper kit (copied once by new-cli
 
 ---
 
-## 🧰 Scripts
+## Scripts
 
 All scripts are read-only towards websites: they never click "save", submit forms or log in.
 
@@ -165,7 +165,7 @@ node <skill>/scripts/shot.mjs file:///abs/path/preview/acme/home-a/index.html 14
 
 ---
 
-## ⚖️ Built-in rules
+## Built-in rules
 
 - **References are mood and structure only.** No copied logos, names, wording, illustrations or features the client has not confirmed. It will not build a page that impersonates a real company.
 - **No invented client facts.** Reviews, ratings, prices, licence or registration numbers, stats and awards are placeholders, or `SAMPLE` content you allowed. Samples are never published as real and never go into review schema.
@@ -175,7 +175,7 @@ node <skill>/scripts/shot.mjs file:///abs/path/preview/acme/home-a/index.html 14
 
 ---
 
-## 🆘 Troubleshooting
+## Troubleshooting
 
 | Problem | Fix |
 |---|---|
@@ -187,7 +187,7 @@ node <skill>/scripts/shot.mjs file:///abs/path/preview/acme/home-a/index.html 14
 
 ---
 
-## 📁 What's inside
+## What's inside
 
 ```
 ashlar/
@@ -206,10 +206,10 @@ ashlar/
 
 ---
 
-## 📜 License
+## License
 
 [MIT](LICENSE). Free to use, change and share. Reference sites you measure and their content belong to their owners: use your teardowns for learning structure and craft, not for copying.
 
-## 🙏 Credits
+## Credits
 
-Made with [Claude Code](https://claude.com/claude-code). Rendering and measuring use headless Chrome or Edge through the Chrome DevTools Protocol.
+Rendering and measuring use headless Chrome or Edge through the Chrome DevTools Protocol.
