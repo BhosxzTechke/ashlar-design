@@ -47,8 +47,16 @@ Then branch:
 Ask this as its own question, with these options:
 1. **I have a URL or two** (user pastes links).
 2. **I have an image or screenshot** (user shares one or more as a visual direction).
-3. **Scout for me**: you search for **5 sites** that fit what the interview has told you so far (business, audience, feel) and the user picks one or more. Give each pick one line on why it fits. Never scout before you know the business.
+3. **Scout for me**: you search for **5 sites** that fit what the interview has told you so far (business, audience, feel) and the user picks one or more. Give each pick one line on why it fits. Never scout before you know the business. Follow **How to scout 5** below.
 4. **No reference, go with the flow**: you propose from the interview answers only.
+
+**How to scout 5** (a list of same-trade sites was rejected as "not modern and old"; this is the method that worked):
+1. **Look outside the client's trade.** Trade, supplier and "best <trade> websites" lists are mostly dated. Search neighbouring fields where design is current: home tech, prefab and architecture, modern home services, consumer hardware, hospitality. A same-trade site only gets in if it stands beside those.
+2. **Collect 12 to 16 candidates and look at every one** with `scripts/scout-shots.mjs` (contact sheets). Never recommend from a search result, a title or memory.
+3. **Drop anything that looks dated:** icon rows, sliders, stock hero with a centred caption, cramped menus, default fonts, small images. Also drop sites that were blocked, blank or broken.
+4. **Keep 5 that differ from each other** in hero, type and mood, so the pick tells you something. Avoid ones that lead back to the last client's look (check its `patterns-used.md`).
+5. **Show a table:** link, and what to take from it for THIS client (structure and craft). Recommend a pair: one for structure or force, one for tone or explanation.
+6. If all 5 are rejected, ask for one site they like from any industry, and say what you will change in the search. Do not send the same kind of list again.
 
 Rules:
 - **Measure every picked reference** with `scripts/probe-reference.mjs` and write a `teardown.md` before designing (see `references/quality-and-motion.md` section 5). Copy its craft, not only its idea.

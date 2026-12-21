@@ -88,7 +88,7 @@ Claude will ask its questions first. Open questions (name, what they sell) are p
 ### Useful things to say
 | Say | What happens |
 |---|---|
-| "Scout 5 reference sites for me" | It finds 5 sites that fit your business and lets you pick |
+| "Scout 5 reference sites for me" | It looks at 12 to 16 modern sites, mostly outside your trade, drops the dated ones and shows you 5 to pick from |
 | "Make it more premium" | It removes before adding: fewer boxes, more space, calmer type, then one or two quiet motions |
 | "They look similar" | It changes structure and mood (hero type, section order, rhythm), not only colours |
 | "Measure this section of <url>" | It runs the probe on that section and writes a teardown |
@@ -147,6 +147,7 @@ All scripts are read-only towards websites: they never click "save", submit form
 | Script | What it does |
 |---|---|
 | `scripts/new-client.mjs` | Creates the client folders above (never overwrites a file) |
+| `scripts/scout-shots.mjs` | Screenshots candidate reference sites (3 scroll positions each) into contact sheets, so every site is looked at before it is recommended |
 | `scripts/probe-reference.mjs` | Measures the first screen of a reference site, or any section with an anchor text: 2x screenshot, every element's computed style, a type-ladder and surfaces summary |
 | `scripts/shot.mjs` | Real-viewport full-page screenshot, scrolls slowly so reveal animations fire, reports horizontal overflow |
 | `scripts/probe-reveal.mjs` | Lists any animated block that never became visible |
@@ -158,6 +159,7 @@ All scripts are read-only towards websites: they never click "save", submit form
 
 Examples:
 ```bash
+node <skill>/scripts/scout-shots.mjs _research/acme/scout first=https://example.com second=https://example.org
 node <skill>/scripts/probe-reference.mjs https://example.com _research/acme/refs/example-teardown/example
 node <skill>/scripts/probe-reference.mjs https://example.com _research/acme/refs/example-teardown/pricing 1440 1000 "Simple pricing"
 node <skill>/scripts/shot.mjs file:///abs/path/preview/acme/home-a/index.html 1440 900 _shots/acme/home-1440.png
